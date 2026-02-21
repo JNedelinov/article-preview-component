@@ -1,0 +1,54 @@
+@font-face {
+  font-family: 'Manrope';
+  src: url('../assets/fonts/Manrope/Manrope-VariableFont_wght.ttf');
+}
+
+:root {
+  --grey-900: hsl(217, 19%, 35%);
+  --grey-500: hsl(214, 17%, 51%);
+  --grey-400: hsl(212, 23%, 69%);
+  --grey-200: hsl(210, 46%, 95%);
+
+  --spacing-0: 0px;
+  --spacing-200: 16px;
+  --spacing-300: 24px;
+  --spacing-400: 32px;
+  --spacing-500: 40px;
+  --spacing-600: 48px;
+  --spacing-700: 56px;
+  --spacing-800: 64px;
+  --spacing-1300: 104px;
+  --spacing-2000: 160px;
+}
+
+.text-preset-1-bold {
+  font-size: 1.5rem;
+  font-weight: 800;
+  line-height: 130%;
+  letter-spacing: 0.25px;
+}
+
+.text-preset-2-md,
+.text-preset-2-bold {
+  font-size: 13px;
+  line-height: 140%;
+  letter-spacing: 0.12%;
+}
+
+.text-preset-2-md {
+  font-weight: 400;
+}
+
+.text-preset-2-bold {
+  font-weight: 800;
+}
+
+.text-preset-3 {
+  font-size: 13px;
+  line-height: 140%;
+  letter-spacing: 0.25%;
+}
+
+body {
+  font-family: 'Manrope', sans-serif;
+}
