@@ -3,6 +3,12 @@
   src: url('../assets/fonts/Manrope/Manrope-VariableFont_wght.ttf');
 }
 
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
 :root {
   --grey-900: hsl(217, 19%, 35%);
   --grey-500: hsl(214, 17%, 51%);
@@ -22,7 +28,7 @@
 }
 
 .text-preset-1-bold {
-  font-size: 1.5rem;
+  font-size: 1.25rem;
   font-weight: 800;
   line-height: 130%;
   letter-spacing: 0.25px;
@@ -49,6 +55,120 @@
   letter-spacing: 0.25%;
 }
 
-body {
+html {
   font-family: 'Manrope', sans-serif;
+}
+
+body {
+  min-height: 100vh;
+
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+
+  background-color: #ecf2f8;
+}
+
+img {
+  max-width: 100%;
+}
+
+button {
+  cursor: pointer;
+}
+
+.card-container {
+  flex-grow: 1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.hidden {
+  display: none !important;
+}
+
+div#root {
+  margin: 4rem 2rem;
+  /* display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center; */
+
+  display: grid;
+  grid-template-rows: 1fr 2fr;
+
+  border-radius: 0.625rem;
+  overflow: hidden;
+}
+
+header {
+  max-width: 100%;
+
+  background: url('../assets/images/drawers.jpg');
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: cover;
+}
+
+main {
+  padding: 2rem 2rem 1rem 2rem;
+  display: flex;
+  flex-direction: column;
+  gap: 3rem;
+
+  background-color: white;
+}
+
+.card-top {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.card-top .heading {
+  color: var(--grey-900);
+}
+
+.card-top .description {
+  color: var(--grey-500);
+}
+
+.card-bottom {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.card-bottom .author,
+.card-bottom .share {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+.avatar-container {
+  max-width: 40px;
+  display: flex;
+  align-items: center;
+}
+
+.avatar-container img {
+  border-radius: 50%;
+}
+
+.card-bottom .btn-container .btn {
+  width: 2rem;
+  height: 2rem;
+  border: none;
+  border-radius: 50%;
+}
+
+.card-bottom .name {
+  color: var(--grey-900);
+}
+
+.card-bottom .publication-date {
+  color: var(--grey-400);
 }
