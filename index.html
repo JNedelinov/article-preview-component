@@ -34,9 +34,7 @@
   <body>
     <div class="card-container">
       <div id="root">
-        <header class="img-banner">
-          <!-- <img src="./assets/images/drawers.jpg" alt="drawers" /> -->
-        </header>
+        <header class="img-banner"></header>
 
         <main>
           <div class="card-top">
@@ -64,30 +62,35 @@
               </div>
             </div>
 
-            <div class="share hidden">
-              <p>Share</p>
-              <ul class="media-links">
-                <li class="link">
-                  <a href="/"
-                    ><img src="./assets/images/icon-facebook.svg" alt=""
-                  /></a>
-                </li>
-                <li class="link">
-                  <a href="/"
-                    ><img src="./assets/images/icon-twitter.svg" alt=""
-                  /></a>
-                </li>
-                <li class="link">
-                  <a href="/"
-                    ><img src="./assets/images/icon-pinterest.svg" alt=""
-                  /></a>
-                </li>
-              </ul>
-            </div>
-
             <div class="btn-container">
-              <button class="btn" type="button">
-                <img src="./assets/images/icon-share.svg" alt="share icon" />
+              <div class="share hidden">
+                <p class="text-preset-3">Share</p>
+                <ul class="media-links">
+                  <li class="link">
+                    <a href="/"
+                      ><img src="./assets/images/icon-facebook.svg" alt=""
+                    /></a>
+                  </li>
+                  <li class="link">
+                    <a href="/"
+                      ><img src="./assets/images/icon-twitter.svg" alt=""
+                    /></a>
+                  </li>
+                  <li class="link">
+                    <a href="/"
+                      ><img src="./assets/images/icon-pinterest.svg" alt=""
+                    /></a>
+                  </li>
+                </ul>
+              </div>
+
+              <button id="share-btn" class="btn" type="button">
+                <svg xmlns="http://www.w3.org/2000/svg" width="15" height="13">
+                  <path
+                    fill="#6E8098"
+                    d="M15 6.495L8.766.014V3.88H7.441C3.33 3.88 0 7.039 0 10.936v2.049l.589-.612C2.59 10.294 5.422 9.11 8.39 9.11h.375v3.867L15 6.495z"
+                  />
+                </svg>
               </button>
             </div>
           </div>
