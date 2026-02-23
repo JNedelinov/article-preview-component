@@ -1,43 +1,43 @@
-.card-top {
+.preview-card__header {
   display: flex;
   flex-direction: column;
   gap: 1.5rem;
 }
 
-.card-top .heading {
+.preview-card__title {
   color: var(--grey-900);
 }
 
-.card-top .description {
+.preview-card__description {
   color: var(--grey-500);
 }
 
-.card-bottom {
+.preview-card__meta {
   display: flex;
   justify-content: space-between;
   align-items: center;
 }
 
-.card-bottom .author {
+.author-profile {
   display: flex;
   align-items: center;
   gap: 1rem;
 }
 
-.card-bottom .name {
+.author-profile__name {
   color: var(--grey-900);
 }
 
-.card-bottom .publication-date {
+.author-profile__date {
   color: var(--grey-400);
 }
 
-.avatar-container {
+.author-profile__avatar-wrapper {
   max-width: 40px;
   display: flex;
   align-items: center;
 }
 
-.avatar-container img {
+.author-profile__avatar {
   border-radius: 50%;
 }

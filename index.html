@@ -3,7 +3,6 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <!-- displays site properly based on user's device -->
 
     <link
       rel="icon"
@@ -20,7 +19,6 @@
 
     <title>Frontend Mentor | Article preview component</title>
 
-    <!-- Feel free to remove these styles or customise in your own stylesheet 👍 -->
     <style>
       .attribution {
         font-size: 11px;
@@ -32,60 +30,103 @@
     </style>
   </head>
   <body>
-    <div class="card-container">
-      <div id="root">
-        <header class="img-banner"></header>
+    <main class="main-container">
+      <article class="preview-card" aria-labelledby="article-title">
+        <div
+          class="preview-card__banner"
+          role="img"
+          aria-label="A drawer with a vase on top"
+        ></div>
 
-        <main>
-          <div class="card-top">
-            <div class="heading text-preset-1-bold">
+        <div class="preview-card__content">
+          <header class="preview-card__header">
+            <h1
+              id="article-title"
+              class="preview-card__title text-preset-1-bold"
+            >
               Shift the overall look and feel by adding these wonderful touches
               to furniture in your home
-            </div>
-            <div class="description text-preset-2-md">
+            </h1>
+            <p class="preview-card__description text-preset-2-md">
               Ever been in a room and felt like something was missing? Perhaps
               it felt slightly bare and uninviting. I’ve got some simple tips to
               help you make any room feel complete.
-            </div>
-          </div>
-          <div class="card-bottom">
-            <div class="author">
-              <div class="avatar-container">
+            </p>
+          </header>
+
+          <footer class="preview-card__meta">
+            <div class="author-profile">
+              <div class="author-profile__avatar-wrapper">
                 <img
+                  class="author-profile__avatar"
                   src="./assets/images/avatar-michelle.jpg"
-                  alt="avatar of the user"
+                  alt="Michelle Appleton"
                 />
               </div>
-              <div class="info">
-                <p class="name text-preset-2-bold">Michelle Appleton</p>
-                <p class="publication-date text-preset-2-md">28 Jun 2020</p>
+              <div class="author-profile__info">
+                <p class="author-profile__name text-preset-2-bold">
+                  Michelle Appleton
+                </p>
+                <time
+                  class="author-profile__date text-preset-2-md"
+                  datetime="2020-06-28"
+                  >28 Jun 2020</time
+                >
               </div>
             </div>
 
-            <div class="btn-container">
-              <div class="share hidden">
-                <p class="text-preset-3">Share</p>
-                <ul class="media-links">
-                  <li class="link">
-                    <a href="/"
-                      ><img src="./assets/images/icon-facebook.svg" alt=""
-                    /></a>
+            <div class="share-module">
+              <div
+                id="share-popup"
+                class="share-module__popup hidden"
+                role="tooltip"
+              >
+                <span class="share-module__label text-preset-3">Share</span>
+                <ul class="share-module__links">
+                  <li>
+                    <a href="#" aria-label="Share on Facebook">
+                      <img
+                        src="./assets/images/icon-facebook.svg"
+                        alt=""
+                        aria-hidden="true"
+                      />
+                    </a>
                   </li>
-                  <li class="link">
-                    <a href="/"
-                      ><img src="./assets/images/icon-twitter.svg" alt=""
-                    /></a>
+                  <li>
+                    <a href="#" aria-label="Share on Twitter">
+                      <img
+                        src="./assets/images/icon-twitter.svg"
+                        alt=""
+                        aria-hidden="true"
+                      />
+                    </a>
                   </li>
-                  <li class="link">
-                    <a href="/"
-                      ><img src="./assets/images/icon-pinterest.svg" alt=""
-                    /></a>
+                  <li>
+                    <a href="#" aria-label="Share on Pinterest">
+                      <img
+                        src="./assets/images/icon-pinterest.svg"
+                        alt=""
+                        aria-hidden="true"
+                      />
+                    </a>
                   </li>
                 </ul>
               </div>
 
-              <button id="share-btn" class="btn" type="button">
-                <svg xmlns="http://www.w3.org/2000/svg" width="15" height="13">
+              <button
+                id="share-toggle-btn"
+                class="share-module__btn"
+                type="button"
+                aria-expanded="false"
+                aria-controls="share-popup"
+                aria-label="Toggle share options"
+              >
+                <svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  width="15"
+                  height="13"
+                  aria-hidden="true"
+                >
                   <path
                     fill="#6E8098"
                     d="M15 6.495L8.766.014V3.88H7.441C3.33 3.88 0 7.039 0 10.936v2.049l.589-.612C2.59 10.294 5.422 9.11 8.39 9.11h.375v3.867L15 6.495z"
@@ -93,17 +134,25 @@
                 </svg>
               </button>
             </div>
-          </div>
-        </main>
-      </div>
-    </div>
+          </footer>
+        </div>
+      </article>
+    </main>
 
-    <footer>
+    <footer class="site-footer">
       <div class="attribution">
         Challenge by
-        <a href="https://www.frontendmentor.io?ref=challenge" target="_blank"
+        <a
+          href="https://www.frontendmentor.io/challenges/article-preview-component-dYBN_pYFT"
+          target="_blank"
+          rel="noopener noreferrer"
           >Frontend Mentor</a
-        >. Coded by <a href="#">Your Name Here</a>.
+        >. Coded by
+        <a
+          href="https://www.frontendmentor.io/profile/JNedelinov"
+          target="_blank"
+          >JNedelinov</a
+        >.
       </div>
     </footer>
   </body>

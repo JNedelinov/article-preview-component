@@ -2,7 +2,7 @@
   display: none !important;
 }
 
-.card-container {
+.main-container {
   flex-grow: 1;
   display: flex;
   justify-content: center;
@@ -10,33 +10,33 @@
   max-width: 49rem;
 }
 
-div#root {
+.preview-card {
   margin: 4rem 2rem;
   display: grid;
   grid-template-rows: 200px auto;
   border-radius: 0.625rem;
   overflow: hidden;
+  background-color: white; /* Moved from the old main tag */
 }
 
-header {
+.preview-card__banner {
   background: url('../assets/images/drawers.jpg');
   background-repeat: no-repeat;
   background-position: center;
   background-size: cover;
 }
 
-main {
+.preview-card__content {
   padding: 2rem 2rem 1rem 2rem;
   display: flex;
   flex-direction: column;
   gap: 3rem;
-  background-color: white;
   position: relative;
 }
 
 /* Layout-specific media queries */
 @media (min-width: 530px) {
-  div#root {
+  .preview-card {
     margin-right: 2.6rem;
     margin-left: 2.6rem;
     grid-template-rows: auto;
@@ -44,13 +44,13 @@ main {
     overflow: visible;
   }
 
-  header {
+  .preview-card__banner {
     background-position: left;
     border-top-left-radius: 0.625rem;
     border-bottom-left-radius: 0.625rem;
   }
 
-  main {
+  .preview-card__content {
     padding: 2rem;
     border-top-right-radius: 0.625rem;
     border-bottom-right-radius: 0.625rem;
@@ -58,7 +58,7 @@ main {
 }
 
 @media (min-width: 1024px) {
-  main {
+  .preview-card__content {
     padding: 2.5rem;
   }
 }

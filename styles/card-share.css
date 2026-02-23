@@ -1,17 +1,23 @@
-.card-bottom .btn-container .btn {
+.share-module__btn {
   width: 2rem;
   height: 2rem;
   border: none;
   border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
 }
 
-.card-bottom.share-clicked {
+/* Active State (Mobile Default) 
+  Toggle this class on the .preview-card__meta element via JS 
+*/
+.preview-card__meta--share-active {
   margin: -1rem -2rem;
   padding: 1rem 2rem;
   background-color: var(--grey-900);
 }
 
-.card-bottom.share-clicked .btn-container {
+.preview-card__meta--share-active .share-module {
   width: 100%;
   display: flex;
   justify-content: space-between;
@@ -20,7 +26,7 @@
   gap: 1.5rem;
 }
 
-.card-bottom.share-clicked .btn-container .share {
+.share-module__popup {
   display: flex;
   align-items: center;
   gap: 1.5rem;
@@ -29,15 +35,15 @@
   color: var(--grey-400);
 }
 
-.card-bottom.share-clicked .btn-container .btn {
+.preview-card__meta--share-active .share-module__btn {
   background-color: var(--grey-500);
 }
 
-.card-bottom.share-clicked .btn-container .btn svg path {
+.preview-card__meta--share-active .share-module__btn svg path {
   fill: white;
 }
 
-.card-bottom.share-clicked .btn-container .share .media-links {
+.share-module__links {
   display: flex;
   align-items: center;
   justify-content: center;
@@ -45,7 +51,7 @@
   list-style: none;
 }
 
-.card-bottom.share-clicked .btn-container .share .media-links .link a {
+.share-module__links li a {
   display: flex;
   justify-content: center;
   align-items: center;
@@ -54,19 +60,19 @@
 
 /* Share state specific media queries */
 @media (min-width: 530px) {
-  .card-bottom.share-clicked {
+  .preview-card__meta--share-active {
     margin: 0;
     padding: 0;
     position: relative;
     background-color: inherit;
   }
 
-  .card-bottom.share-clicked .btn-container {
+  .preview-card__meta--share-active .share-module {
     position: relative;
     width: auto;
   }
 
-  .card-bottom.share-clicked .btn-container .share {
+  .share-module__popup {
     position: absolute;
     margin: 0;
     top: 0;
@@ -78,20 +84,20 @@
     box-shadow: 10px 10px 35px var(--grey-400);
   }
 
-  .card-bottom.share-clicked .btn-container .share p {
+  .share-module__label {
     font-size: 0.625rem;
   }
 
-  .card-bottom.share-clicked .btn-container .share .media-links {
+  .share-module__links {
     z-index: 99;
     flex-wrap: nowrap;
   }
 
-  .card-bottom.share-clicked .btn-container .share .media-links .link img {
+  .share-module__links li img {
     max-width: 0.8rem;
   }
 
-  .card-bottom.share-clicked .btn-container .share::after {
+  .share-module__popup::after {
     display: block;
     font-family: 'Font Awesome 7 Free';
     content: '\f0dd';
@@ -106,19 +112,19 @@
 }
 
 @media (min-width: 1024px) {
-  .card-bottom.share-clicked .btn-container .share {
+  .share-module__popup {
     padding: 1rem 2rem;
   }
 
-  .card-bottom.share-clicked .btn-container .share p {
+  .share-module__label {
     font-size: 0.81rem;
   }
 
-  .card-bottom.share-clicked .btn-container .share .media-links {
+  .share-module__links {
     z-index: 99;
   }
 
-  .card-bottom.share-clicked .btn-container .share .media-links .link img {
+  .share-module__links li img {
     max-width: none;
   }
 }
