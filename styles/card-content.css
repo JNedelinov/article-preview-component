@@ -1,0 +1,43 @@
+.card-top {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.card-top .heading {
+  color: var(--grey-900);
+}
+
+.card-top .description {
+  color: var(--grey-500);
+}
+
+.card-bottom {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.card-bottom .author {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+.card-bottom .name {
+  color: var(--grey-900);
+}
+
+.card-bottom .publication-date {
+  color: var(--grey-400);
+}
+
+.avatar-container {
+  max-width: 40px;
+  display: flex;
+  align-items: center;
+}
+
+.avatar-container img {
+  border-radius: 50%;
+}

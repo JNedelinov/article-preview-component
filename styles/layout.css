@@ -1,0 +1,64 @@
+.hidden {
+  display: none !important;
+}
+
+.card-container {
+  flex-grow: 1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  max-width: 49rem;
+}
+
+div#root {
+  margin: 4rem 2rem;
+  display: grid;
+  grid-template-rows: 200px auto;
+  border-radius: 0.625rem;
+  overflow: hidden;
+}
+
+header {
+  background: url('../assets/images/drawers.jpg');
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: cover;
+}
+
+main {
+  padding: 2rem 2rem 1rem 2rem;
+  display: flex;
+  flex-direction: column;
+  gap: 3rem;
+  background-color: white;
+  position: relative;
+}
+
+/* Layout-specific media queries */
+@media (min-width: 530px) {
+  div#root {
+    margin-right: 2.6rem;
+    margin-left: 2.6rem;
+    grid-template-rows: auto;
+    grid-template-columns: 1fr 1.5fr;
+    overflow: visible;
+  }
+
+  header {
+    background-position: left;
+    border-top-left-radius: 0.625rem;
+    border-bottom-left-radius: 0.625rem;
+  }
+
+  main {
+    padding: 2rem;
+    border-top-right-radius: 0.625rem;
+    border-bottom-right-radius: 0.625rem;
+  }
+}
+
+@media (min-width: 1024px) {
+  main {
+    padding: 2.5rem;
+  }
+}

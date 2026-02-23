@@ -1,0 +1,32 @@
+@font-face {
+  font-family: 'Manrope';
+  src: url('../assets/fonts/Manrope/Manrope-VariableFont_wght.ttf');
+}
+
+.text-preset-1-bold {
+  font-size: 1.25rem;
+  font-weight: 800;
+  line-height: 130%;
+  letter-spacing: 0.25px;
+}
+
+.text-preset-2-md,
+.text-preset-2-bold {
+  font-size: 13px;
+  line-height: 140%;
+  letter-spacing: 0.12%;
+}
+
+.text-preset-2-md {
+  font-weight: 400;
+}
+
+.text-preset-2-bold {
+  font-weight: 800;
+}
+
+.text-preset-3 {
+  font-size: 13px;
+  line-height: 140%;
+  letter-spacing: 0.15rem;
+}

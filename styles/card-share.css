@@ -1,0 +1,124 @@
+.card-bottom .btn-container .btn {
+  width: 2rem;
+  height: 2rem;
+  border: none;
+  border-radius: 50%;
+}
+
+.card-bottom.share-clicked {
+  margin: -1rem -2rem;
+  padding: 1rem 2rem;
+  background-color: var(--grey-900);
+}
+
+.card-bottom.share-clicked .btn-container {
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 1.5rem;
+}
+
+.card-bottom.share-clicked .btn-container .share {
+  display: flex;
+  align-items: center;
+  gap: 1.5rem;
+  background-color: var(--grey-900);
+  text-transform: uppercase;
+  color: var(--grey-400);
+}
+
+.card-bottom.share-clicked .btn-container .btn {
+  background-color: var(--grey-500);
+}
+
+.card-bottom.share-clicked .btn-container .btn svg path {
+  fill: white;
+}
+
+.card-bottom.share-clicked .btn-container .share .media-links {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 1rem;
+  list-style: none;
+}
+
+.card-bottom.share-clicked .btn-container .share .media-links .link a {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 1rem;
+}
+
+/* Share state specific media queries */
+@media (min-width: 530px) {
+  .card-bottom.share-clicked {
+    margin: 0;
+    padding: 0;
+    position: relative;
+    background-color: inherit;
+  }
+
+  .card-bottom.share-clicked .btn-container {
+    position: relative;
+    width: auto;
+  }
+
+  .card-bottom.share-clicked .btn-container .share {
+    position: absolute;
+    margin: 0;
+    top: 0;
+    right: 50%;
+    transform: translate(50%, -135%);
+    background-color: var(--grey-900);
+    padding: 1rem;
+    border-radius: 0.5rem;
+    box-shadow: 10px 10px 35px var(--grey-400);
+  }
+
+  .card-bottom.share-clicked .btn-container .share p {
+    font-size: 0.625rem;
+  }
+
+  .card-bottom.share-clicked .btn-container .share .media-links {
+    z-index: 99;
+    flex-wrap: nowrap;
+  }
+
+  .card-bottom.share-clicked .btn-container .share .media-links .link img {
+    max-width: 0.8rem;
+  }
+
+  .card-bottom.share-clicked .btn-container .share::after {
+    display: block;
+    font-family: 'Font Awesome 7 Free';
+    content: '\f0dd';
+    font-size: 35px;
+    font-weight: 900;
+    color: var(--grey-900);
+    position: absolute;
+    bottom: 0;
+    left: 50%;
+    transform: translate(-50%, 30%);
+  }
+}
+
+@media (min-width: 1024px) {
+  .card-bottom.share-clicked .btn-container .share {
+    padding: 1rem 2rem;
+  }
+
+  .card-bottom.share-clicked .btn-container .share p {
+    font-size: 0.81rem;
+  }
+
+  .card-bottom.share-clicked .btn-container .share .media-links {
+    z-index: 99;
+  }
+
+  .card-bottom.share-clicked .btn-container .share .media-links .link img {
+    max-width: none;
+  }
+}
